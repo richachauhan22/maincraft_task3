@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">    
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Website</title>
+        <link rel="stylesheet" href="index.css">
+        <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+    </head>
+    <body>  
+        <div class="cursor" id="cursor"></div>
+        <div class="cursor-ring" id="cursorRing"></div>
+        
+          <nav>
+            <button  id ="day-btn" class="day-btn">moon</button>
+          </nav>
+
+          <nav class="link">
+            <a href=" index.html"><strong> CONTACT FORM</strong></a>
+            <a href="submissions.html"> VIEW SUBMISSIONS</a>
+
+          </nav>
+
+         <div class="form-container">
+            <h2>Contact Form</h2>
+            <form id="contactform">
+                <div class="formgroup">
+                    <label for="name">NAME</label>
+                    <input type="text" id="name" placeholder="ENTER YOUR NAME"  >
+                </div>
+
+                 <div class="formgroup">
+                    <label for="email">EMAIL</label>
+                    <input type="email" id="email" placeholder="ENTER YOUR EMAIL"  >
+                </div>
+
+                 <div class="formgroup">
+                    <label for="message">MESSAGE</label>
+                    <input type="text" id="message" placeholder="ENTER YOUR MESSAGE"  >
+                </div>
+
+                <p id="error-message" class="error"> ALL FIELD ARE REQUIRED</p>
+                <button type="submit" >SUBMIT</button><br>
+                
+            </form>
+         </div>
+
+      </div>
+  
+ 
+        <script src="index.js"></script>
+    </body>
+</html>
